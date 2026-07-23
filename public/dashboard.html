@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NEXUS ALZ Dashboard</title>
+
+<link rel="stylesheet" href="css/dashboard.css">
+
+</head>
+
+<body style="opacity:0;">
+
+<div class="dashboard">
+
+    <h1>NEXUS ALZ</h1>
+
+    <div class="build">
+        V0.8 Beta
+    </div>
+
+    <div class="profile">
+
+        <h2 id="username">Loading...</h2>
+
+        <p id="role">Loading...</p>
+
+    </div>
+
+    <div class="time">
+
+        <h3 id="time">00:00:00</h3>
+
+        <p id="date">Loading...</p>
+
+    </div>
+
+    <div class="announcement">
+
+        <h2>📢 Announcement</h2>
+
+        <h3 id="announcement-title">
+            Loading...
+        </h3>
+
+        <p id="announcement-message">
+            Loading...
+        </p>
+
+        <small id="announcement-author">
+            -
+        </small>
+
+        <br>
+
+        <small id="announcement-time">
+            -
+        </small>
+
+    </div>
+
+    <div class="notice">
+
+        V0.8 Beta — Don't expect too much.
+
+    </div>
+
+</div>
+
+      <div id="admin-panel" style="display:none; margin-top:20px;">
+
+    <button
+        onclick="window.location.href='announcement.html'"
+        class="admin-btn">
+
+        📢 SEND ANNOUNCEMENT
+
+    </button>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

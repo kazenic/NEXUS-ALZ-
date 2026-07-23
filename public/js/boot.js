@@ -121,13 +121,13 @@ const intro = [
 
 "NO SIGNAL",
 
-"Searching Tactical Camera...",
+"Searching Signal...",
 
 "SIGNAL FOUND",
 
 "CONNECTING...",
 
-"CAMERA LOCKED"
+"STARTING BOOT"
 
 ];
 
@@ -569,34 +569,29 @@ oldStartBoot();
 ENTER BUTTON
 ========================================= */
 
-enter.onclick=()=>{
+enter.onclick = () => {
 
-document.body.animate([
+    document.body.style.pointerEvents = "none";
 
-{
+    document.body.animate(
+        [
+            {
+                opacity:1
+            },
+            {
+                opacity:0
+            }
+        ],
+        {
+            duration:700,
+            fill:"forwards"
+        }
+    );
 
-opacity:1
+    setTimeout(() => {
 
-},
+        window.location.href = "login.html";
 
-{
-
-opacity:0
-
-}
-
-],{
-
-duration:700,
-
-fill:"forwards"
-
-});
-
-setTimeout(()=>{
-
-window.location.href="loading.html";
-
-},650);
+    },700);
 
 };

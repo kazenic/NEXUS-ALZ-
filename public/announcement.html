@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Send Announcement</title>
+
+<link rel="stylesheet" href="css/dashboard.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<h1>📢 Send Announcement</h1>
+
+<br>
+
+<label>Title</label>
+
+<input id="title" type="text" placeholder="Title">
+
+<br><br>
+
+<label>Announcement</label>
+
+<textarea
+id="message"
+rows="8"
+placeholder="Write announcement here..."
+></textarea>
+
+<br><br>
+
+<label>Priority</label>
+
+<select id="priority">
+
+<option value="normal">Normal</option>
+
+<option value="important">Important</option>
+
+<option value="emergency">Emergency</option>
+
+</select>
+
+<br><br>
+
+<button onclick="sendAnnouncement()">
+SEND
+</button>
+
+<button onclick="history.back()">
+CANCEL
+</button>
+
+</div>
+
+<script src="js/announcement.js"></script>
+
+</body>
+</html>

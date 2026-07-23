@@ -1,0 +1,222 @@
+/* ==========================
+   NEXUS ALZ DASHBOARD V0.8
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+
+    background:#05080f;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    height:100vh;
+
+    overflow:hidden;
+
+}
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    width:100%;
+    height:100%;
+
+    background-image:
+    linear-gradient(rgba(0,255,255,.05) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(0,255,255,.05) 1px,transparent 1px);
+
+    background-size:40px 40px;
+
+}
+
+.dashboard{
+
+    width:1200px;
+
+    height:720px;
+
+    padding:50px;
+
+    border-radius:20px;
+
+    background:rgba(12,18,30,.82);
+
+    border:1px solid rgba(0,255,255,.18);
+
+    backdrop-filter:blur(20px);
+
+    box-shadow:
+    0 0 25px rgba(0,255,255,.15);
+
+}
+
+.dashboard h1{
+
+    color:#00ffff;
+
+    font-size:60px;
+
+    text-shadow:0 0 18px cyan;
+
+}
+
+.build{
+
+    color:#7b7b7b;
+
+    margin-top:8px;
+
+}
+
+.profile{
+
+    margin-top:45px;
+
+}
+
+.profile h2{
+
+    font-size:40px;
+
+}
+
+.profile p{
+
+    color:#00ffff;
+
+    margin-top:8px;
+
+}
+
+.time{
+
+    margin-top:45px;
+
+}
+
+.time h3{
+
+    font-size:48px;
+
+}
+
+.time p{
+
+    margin-top:8px;
+
+    color:#bcbcbc;
+
+}
+
+.announcement-card{
+
+    margin-top:50px;
+
+    padding:25px;
+
+    border-radius:16px;
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(0,255,255,.15);
+
+}
+
+.announcement-header{
+
+    color:#00ffff;
+
+    font-size:24px;
+
+    font-weight:bold;
+
+    margin-bottom:20px;
+
+}
+
+#announcement-title{
+
+    font-size:30px;
+
+    margin-bottom:15px;
+
+}
+
+#announcement-message{
+
+    color:#d8d8d8;
+
+    line-height:28px;
+
+    margin-bottom:20px;
+
+}
+
+.announcement-footer{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    color:#7c7c7c;
+
+    font-size:15px;
+
+}
+
+.notice{
+
+    margin-top:25px;
+
+    color:#6d6d6d;
+
+    font-size:15px;
+
+}
+
+.admin-btn{
+
+    width:100%;
+
+    padding:16px;
+
+    margin-top:20px;
+
+    background:#00d9ff;
+
+    color:#000;
+
+    border:none;
+
+    border-radius:10px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.admin-btn:hover{
+
+    transform:scale(1.02);
+
+    box-shadow:0 0 20px cyan;
+
+}
